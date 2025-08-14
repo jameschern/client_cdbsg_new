@@ -1,0 +1,15 @@
+info face="face" size=93
+common lineHeight=93 scaleW=290 scaleH=281 pages=1
+page id=0 file="hong.png"
+chars count=11
+char id=50 x=234 y=94 width=54 height=92 xoffset=0 yoffset=0 xadvance=54 page=0 chnl=15
+char id=51 x=0 y=93 width=56 height=93 xoffset=0 yoffset=0 xadvance=56 page=0 chnl=15
+char id=46 x=60 y=95 width=24 height=28 xoffset=0 yoffset=0 xadvance=24 page=0 chnl=15
+char id=54 x=60 y=0 width=56 height=93 xoffset=0 yoffset=0 xadvance=56 page=0 chnl=15
+char id=56 x=118 y=0 width=56 height=93 xoffset=0 yoffset=0 xadvance=56 page=0 chnl=15
+char id=57 x=176 y=0 width=56 height=93 xoffset=0 yoffset=0 xadvance=56 page=0 chnl=15
+char id=48 x=0 y=188 width=55 height=93 xoffset=0 yoffset=0 xadvance=55 page=0 chnl=15
+char id=49 x=118 y=95 width=42 height=91 xoffset=0 yoffset=0 xadvance=42 page=0 chnl=15
+char id=52 x=0 y=0 width=58 height=91 xoffset=0 yoffset=0 xadvance=58 page=0 chnl=15
+char id=53 x=234 y=0 width=56 height=92 xoffset=0 yoffset=0 xadvance=56 page=0 chnl=15
+char id=55 x=176 y=95 width=47 height=91 xoffset=0 yoffset=0 xadvance=47 page=0 chnl=15

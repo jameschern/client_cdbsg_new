@@ -1,0 +1,104 @@
+
+theMasses.png
+size: 229,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fa
+  rotate: true
+  xy: 183, 6
+  size: 26, 23
+  orig: 29, 24
+  offset: 2, 0
+  index: -1
+jiao
+  rotate: false
+  xy: 117, 33
+  size: 13, 43
+  orig: 14, 44
+  offset: 0, 0
+  index: -1
+shen
+  rotate: false
+  xy: 205, 44
+  size: 22, 32
+  orig: 22, 32
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 2, 2
+  size: 18, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 208, 27
+  size: 11, 15
+  orig: 12, 17
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 29, 4
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+xiu1
+  rotate: true
+  xy: 171, 34
+  size: 42, 32
+  orig: 42, 33
+  offset: 0, 0
+  index: -1
+xiu2
+  rotate: true
+  xy: 144, 4
+  size: 28, 37
+  orig: 28, 37
+  offset: 0, 0
+  index: -1
+yi1
+  rotate: false
+  xy: 2, 22
+  size: 42, 54
+  orig: 44, 55
+  offset: 2, 0
+  index: -1
+yi2
+  rotate: true
+  xy: 46, 23
+  size: 53, 38
+  orig: 54, 39
+  offset: 0, 0
+  index: -1
+yi3
+  rotate: true
+  xy: 132, 34
+  size: 42, 37
+  orig: 44, 37
+  offset: 1, 0
+  index: -1
+yi4
+  rotate: false
+  xy: 54, 2
+  size: 41, 19
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+yi5
+  rotate: true
+  xy: 97, 3
+  size: 26, 45
+  orig: 27, 47
+  offset: 1, 1
+  index: -1
+yi6
+  rotate: true
+  xy: 86, 31
+  size: 45, 29
+  orig: 46, 29
+  offset: 1, 0
+  index: -1

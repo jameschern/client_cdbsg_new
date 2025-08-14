@@ -1,0 +1,132 @@
+
+sword.png
+size: 4096,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jian
+  rotate: true
+  xy: 1698, 37
+  size: 217, 819
+  orig: 251, 850
+  offset: 17, 16
+  index: -1
+images/jianChecked
+  rotate: true
+  xy: 2, 6
+  size: 248, 846
+  orig: 251, 850
+  offset: 2, 2
+  index: -1
+images/jianH
+  rotate: true
+  xy: 2519, 38
+  size: 216, 819
+  orig: 251, 850
+  offset: 17, 16
+  index: -1
+images/jianHChecked
+  rotate: true
+  xy: 850, 6
+  size: 248, 846
+  orig: 251, 850
+  offset: 2, 2
+  index: -1
+images/tx/ls01
+  rotate: true
+  xy: 2535, 2
+  size: 34, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/ls02
+  rotate: true
+  xy: 2628, 2
+  size: 34, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/ls03
+  rotate: true
+  xy: 1698, 2
+  size: 33, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/ls04
+  rotate: true
+  xy: 2070, 3
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/ls05
+  rotate: true
+  xy: 2163, 3
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/ls06
+  rotate: true
+  xy: 2256, 3
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/ls07
+  rotate: true
+  xy: 1791, 2
+  size: 33, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00001
+  rotate: true
+  xy: 2721, 2
+  size: 34, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00002
+  rotate: true
+  xy: 2814, 2
+  size: 34, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00003
+  rotate: true
+  xy: 1884, 2
+  size: 33, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00004
+  rotate: true
+  xy: 2349, 3
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00005
+  rotate: true
+  xy: 2442, 3
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00006
+  rotate: true
+  xy: 2907, 4
+  size: 32, 91
+  orig: 54, 100
+  offset: 12, 6
+  index: -1
+images/tx/qiandaoliu_fumo_jian_00007
+  rotate: true
+  xy: 1977, 2
+  size: 33, 91
+  orig: 54, 100
+  offset: 11, 6
+  index: -1

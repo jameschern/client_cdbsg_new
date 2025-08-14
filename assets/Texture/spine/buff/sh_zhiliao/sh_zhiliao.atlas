@@ -1,0 +1,125 @@
+
+sh_zhiliao.png
+size: 543,599
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong/jiaxue0001
+  rotate: false
+  xy: 140, 3
+  size: 87, 119
+  orig: 130, 200
+  offset: 19, 49
+  index: -1
+pugong/jiaxue0002
+  rotate: true
+  xy: 2, 2
+  size: 120, 136
+  orig: 130, 200
+  offset: 2, 35
+  index: -1
+pugong/jiaxue0003
+  rotate: true
+  xy: 403, 475
+  size: 122, 138
+  orig: 130, 200
+  offset: 1, 39
+  index: -1
+pugong/jiaxue0004
+  rotate: true
+  xy: 183, 236
+  size: 121, 178
+  orig: 130, 200
+  offset: 2, 6
+  index: -1
+pugong/jiaxue0005
+  rotate: true
+  xy: 2, 240
+  size: 120, 179
+  orig: 130, 200
+  offset: 2, 12
+  index: -1
+pugong/jiaxue0006
+  rotate: true
+  xy: 204, 477
+  size: 120, 197
+  orig: 130, 200
+  offset: 2, 0
+  index: -1
+pugong/jiaxue0007
+  rotate: true
+  xy: 2, 480
+  size: 117, 200
+  orig: 130, 200
+  offset: 3, 0
+  index: -1
+pugong/jiaxue0008
+  rotate: true
+  xy: 2, 362
+  size: 116, 190
+  orig: 130, 200
+  offset: 3, 1
+  index: -1
+pugong/jiaxue0009
+  rotate: true
+  xy: 194, 359
+  size: 116, 187
+  orig: 130, 200
+  offset: 3, 10
+  index: -1
+pugong/jiaxue0010
+  rotate: true
+  xy: 2, 124
+  size: 114, 164
+  orig: 130, 200
+  offset: 4, 18
+  index: -1
+pugong/jiaxue0011
+  rotate: true
+  xy: 229, 10
+  size: 112, 162
+  orig: 130, 200
+  offset: 4, 26
+  index: -1
+pugong/jiaxue0012
+  rotate: false
+  xy: 393, 2
+  size: 111, 122
+  orig: 130, 200
+  offset: 5, 34
+  index: -1
+pugong/jiaxue0013
+  rotate: true
+  xy: 168, 124
+  size: 110, 122
+  orig: 130, 200
+  offset: 5, 41
+  index: -1
+pugong/jiaxue0014
+  rotate: true
+  xy: 383, 364
+  size: 109, 149
+  orig: 130, 200
+  offset: 6, 20
+  index: -1
+pugong/jiaxue0015
+  rotate: true
+  xy: 383, 253
+  size: 109, 149
+  orig: 130, 200
+  offset: 6, 26
+  index: -1
+pugong/jiaxue0016
+  rotate: true
+  xy: 292, 126
+  size: 108, 147
+  orig: 130, 200
+  offset: 6, 33
+  index: -1
+pugong/jiaxue0017
+  rotate: false
+  xy: 441, 129
+  size: 88, 122
+  orig: 130, 200
+  offset: 18, 41
+  index: -1

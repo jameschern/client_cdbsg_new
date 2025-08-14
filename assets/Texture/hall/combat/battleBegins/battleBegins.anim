@@ -1,0 +1,342 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battleBegins",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.433333333333333,
+  "sample": 60,
+  "speed": 2,
+  "wrapMode": 1,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": []
+      }
+    },
+    "paths": {
+      "role1": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -600,
+                -100,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                -100,
+                -100,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -600,
+                -300,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                -100,
+                -300,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role3": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -600,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                -300,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role4": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -600,
+                -200,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                -300,
+                -200,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role5": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -600,
+                -400,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                -300,
+                -400,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role6": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                600,
+                -100,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                100,
+                -100,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role7": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                600,
+                -300,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                100,
+                -300,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role8": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                600,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                300,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role9": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                600,
+                -200,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                300,
+                -200,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "role10": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                600,
+                -400,
+                0
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                300,
+                -400,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "battleAnim": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "aa83fae0-8e63-4693-807d-52280a8828eb"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "8afc0b7f-70f6-4008-a667-4b921bab15a4"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "23cf8da8-1a60-488a-a6e3-5f1bc72f4b4e"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "5601aaff-e1f2-49b6-b186-29085cb6792c"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "b3f9ee45-5fa9-4530-b13d-e72fb934d25e"
+                }
+              },
+              {
+                "frame": 0.8333333333333334,
+                "value": {
+                  "__uuid__": "fdfc2f8c-f0ca-46af-81a3-3047c8a2fdf0"
+                }
+              },
+              {
+                "frame": 1,
+                "value": {
+                  "__uuid__": "d826a929-ea96-4208-aeb7-436ccaf31e4e"
+                }
+              },
+              {
+                "frame": 1.1833333333333333,
+                "value": {
+                  "__uuid__": "754bb35a-3842-4465-a3fc-60c3e34c6f00"
+                }
+              },
+              {
+                "frame": 1.35,
+                "value": {
+                  "__uuid__": "910d67b1-5c8a-4ba8-ab4d-3c4dd991d52a"
+                }
+              },
+              {
+                "frame": 1.5,
+                "value": {
+                  "__uuid__": "36b82953-7ae6-4060-a7ad-da666e26dbd3"
+                }
+              },
+              {
+                "frame": 1.6666666666666667,
+                "value": {
+                  "__uuid__": "c31fb40f-c848-476b-a5ff-2b3b30cad979"
+                }
+              },
+              {
+                "frame": 1.8333333333333333,
+                "value": {
+                  "__uuid__": "cc5b2a57-69ea-4fe6-a036-333089cd1402"
+                }
+              },
+              {
+                "frame": 2,
+                "value": {
+                  "__uuid__": "f91d1167-54e3-489a-9962-38d7c38a8c6f"
+                }
+              },
+              {
+                "frame": 2.1666666666666665,
+                "value": {
+                  "__uuid__": "70489d17-e81f-4da6-8009-a49616744837"
+                }
+              },
+              {
+                "frame": 2.3333333333333335,
+                "value": {
+                  "__uuid__": "de2effa7-43b8-4519-b659-d0ba5ca8880d"
+                }
+              },
+              {
+                "frame": 2.4166666666666665,
+                "value": null
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

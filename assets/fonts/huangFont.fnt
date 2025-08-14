@@ -1,0 +1,14 @@
+info face="face" size=22
+common lineHeight=22 scaleW=90 scaleH=70 pages=1
+page id=0 file="vipFont.png"
+chars count=10
+char id=48 x=0 y=0 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=49 x=23 y=48 width=16 height=22 xoffset=0 yoffset=0 xadvance=16 page=0 chnl=15
+char id=50 x=23 y=0 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=51 x=46 y=0 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=52 x=0 y=24 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=53 x=23 y=24 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=54 x=46 y=24 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=55 x=69 y=0 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=56 x=69 y=24 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15
+char id=57 x=0 y=48 width=21 height=22 xoffset=0 yoffset=0 xadvance=21 page=0 chnl=15

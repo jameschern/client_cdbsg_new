@@ -1,0 +1,29 @@
+{
+  "path": [
+    "import ButtonPlus from \"../Common/Components/ButtonPlus\";"
+  ],
+  "map": {
+    "_Node": "cc.Node",
+    "_Label": "cc.Label",
+    "_Button": "cc.Button",
+    "_Sprite": "cc.Sprite",
+    "_RichText": "cc.RichText",
+    "_Mask": "cc.Mask",
+    "_MotionStreak": "cc.MotionStreak",
+    "_TiledMap": "cc.TiledMap",
+    "_TiledTile": "cc.TiledTile",
+    "_Spine": "sp.Skeleton",
+    "_Graphics": "cc.Graphics",
+    "_Animation": "cc.Animation",
+    "_WebView": "cc.WebView",
+    "_EditBox": "cc.EditBox",
+    "_ScrollView": "cc.ScrollView",
+    "_VideoPlayer": "cc.VideoPlayer",
+    "_ProgressBar": "cc.ProgressBar",
+    "_PageView": "cc.PageView",
+    "_Slider": "cc.Slider",
+    "_Toggle": "cc.Toggle",
+    "_ToggleContainer": "cc.ToggleContainer",
+    "_ButtonPlus": "ButtonPlus"
+  }
+}

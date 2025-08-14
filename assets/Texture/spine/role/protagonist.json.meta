@@ -1,0 +1,12 @@
+{
+  "ver": "1.2.5",
+  "uuid": "d41bd7bb-f6cd-4a6a-bc4a-9d59c21ac1b8",
+  "importer": "spine",
+  "textures": [
+    "c87a3138-edf2-46fc-9390-179d804f4ed5",
+    "a5c7ce17-8873-46ff-a8ac-998ed2a3e821",
+    "af6713fd-9fc6-4873-8b3d-cb22f45b009f"
+  ],
+  "scale": 1,
+  "subMetas": {}
+}

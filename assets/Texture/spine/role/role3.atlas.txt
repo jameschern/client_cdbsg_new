@@ -1,0 +1,132 @@
+
+role3.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fa
+  rotate: false
+  xy: 231, 883
+  size: 105, 109
+  orig: 105, 109
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: false
+  xy: 648, 391
+  size: 142, 294
+  orig: 142, 294
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: true
+  xy: 391, 23
+  size: 140, 288
+  orig: 142, 288
+  offset: 0, 0
+  index: -1
+shen
+  rotate: 270
+  xy: 2, 577
+  size: 257, 369
+  orig: 258, 369
+  offset: 0, 0
+  index: -1
+shou
+  rotate: 270
+  xy: 2, 222
+  size: 744, 663
+  orig: 744, 663
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 225, 779
+  size: 180, 107
+  orig: 180, 112
+  offset: 0, 3
+  index: -1
+shou2
+  rotate: 270
+  xy: 2, 30
+  size: 189, 198
+  orig: 190, 198
+  offset: 1, 0
+  index: -1
+tou
+  rotate: false
+  xy: 667, 57
+  size: 112, 179
+  orig: 112, 179
+  offset: 0, 0
+  index: -1
+xiu1
+  rotate: true
+  xy: 672, 222
+  size: 170, 95
+  orig: 170, 95
+  offset: 0, 0
+  index: -1
+xiu2
+  rotate: false
+  xy: 534, 965
+  size: 181, 284
+  orig: 181, 284
+  offset: 0, 0
+  index: -1
+yi1
+  rotate: 180
+  xy: 394, 550
+  size: 340, 374
+  orig: 340, 374
+  offset: 0, 0
+  index: -1
+yi2
+  rotate: true
+  xy: 58, 3
+  size: 258, 335
+  orig: 258, 335
+  offset: 0, 0
+  index: -1
+yi3
+  rotate: 180
+  xy: 516, 496
+  size: 234, 354
+  orig: 234, 354
+  offset: 0, 0
+  index: -1
+yi4
+  rotate: true
+  xy: 99, 178
+  size: 136, 571
+  orig: 136, 571
+  offset: 0, 0
+  index: -1
+yi5
+  rotate: 180
+  xy: 296, 811
+  size: 277, 581
+  orig: 277, 582
+  offset: 0, 1
+  index: -1
+yi6
+  rotate: false
+  xy: 640, 1054
+  size: 139, 337
+  orig: 139, 337
+  offset: 0, 0
+  index: -1
+yi7
+  rotate: true
+  xy: 137, 301
+  size: 202, 533
+  orig: 202, 533
+  offset: 0, 0
+  index: -1
+yi8
+  rotate: false
+  xy: 2, 810
+  size: 477, 580
+  orig: 477, 580
+  offset: 0, 0
+  index: -1

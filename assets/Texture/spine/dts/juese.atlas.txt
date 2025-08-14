@@ -1,0 +1,125 @@
+
+juese.png
+size: 1885,1228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fa1
+  rotate: true
+  xy: 1346, 254
+  size: 47, 104
+  orig: 47, 104
+  offset: 0, 0
+  index: -1
+fa2
+  rotate: false
+  xy: 1547, 1099
+  size: 50, 127
+  orig: 50, 127
+  offset: 0, 0
+  index: -1
+fa3
+  rotate: false
+  xy: 503, 87
+  size: 34, 117
+  orig: 35, 118
+  offset: 1, 0
+  index: -1
+fa4
+  rotate: true
+  xy: 2, 206
+  size: 312, 571
+  orig: 312, 571
+  offset: 0, 0
+  index: -1
+hudie
+  rotate: true
+  xy: 1547, 1037
+  size: 60, 46
+  orig: 60, 46
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 577, 975
+  size: 251, 968
+  orig: 251, 968
+  offset: 0, 0
+  index: -1
+jijao2
+  rotate: true
+  xy: 575, 26
+  size: 216, 887
+  orig: 216, 887
+  offset: 0, 0
+  index: -1
+qun1
+  rotate: true
+  xy: 577, 515
+  size: 458, 724
+  orig: 458, 724
+  offset: 0, 0
+  index: -1
+qun2
+  rotate: true
+  xy: 575, 244
+  size: 269, 769
+  orig: 269, 769
+  offset: 0, 0
+  index: -1
+qun3
+  rotate: false
+  xy: 1599, 614
+  size: 284, 612
+  orig: 284, 612
+  offset: 0, 0
+  index: -1
+shen
+  rotate: true
+  xy: 2, 2
+  size: 202, 370
+  orig: 202, 370
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 2, 520
+  size: 573, 706
+  orig: 573, 706
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 1346, 303
+  size: 139, 219
+  orig: 139, 220
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: false
+  xy: 1487, 345
+  size: 110, 177
+  orig: 112, 178
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 374, 2
+  size: 127, 202
+  orig: 127, 202
+  offset: 0, 0
+  index: -1
+xiu1
+  rotate: false
+  xy: 1599, 16
+  size: 265, 596
+  orig: 265, 596
+  offset: 0, 0
+  index: -1
+yaodai
+  rotate: false
+  xy: 1303, 524
+  size: 294, 449
+  orig: 294, 449
+  offset: 0, 0
+  index: -1

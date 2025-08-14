@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "77026191-2cdc-4c6e-947d-a3caf68d5c1d",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 993,
+  "height": 413,
+  "platformSettings": {},
+  "subMetas": {
+    "meiyuesaiji_s1_banner": {
+      "ver": "1.0.6",
+      "uuid": "1c1aac56-6337-4e32-94f0-131062b77144",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "77026191-2cdc-4c6e-947d-a3caf68d5c1d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -0.5,
+      "trimX": 4,
+      "trimY": 3,
+      "width": 985,
+      "height": 408,
+      "rawWidth": 993,
+      "rawHeight": 413,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
